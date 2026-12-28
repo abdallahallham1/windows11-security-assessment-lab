@@ -8,6 +8,31 @@
 
 This project documents an authorized self-assessment of the author's own Windows host using Kali Linux, MSFVenom, and Metasploit. The work covers payload execution, a reverse HTTPS Meterpreter session, system and user enumeration, UAC configuration review, and integrity-level analysis.
 
+## Full Technical Report
+
+- [Download the technical report (PDF)](REPORT.pdf) — recommended reading version.
+- [Open the editable report (DOCX)](REPORT.docx).
+- [View the LinkedIn post draft](LINKEDIN_POST.md).
+
+## Repository Structure
+
+```text
+windows11-security-assessment-lab/
+├── README.md
+├── REPORT.pdf
+├── REPORT.docx
+├── LINKEDIN_POST.md
+└── evidence/
+    ├── 01_kali_interface_payload_list.png
+    ├── 02_payload_generation.png
+    ├── 03_handler_meterpreter_sysinfo.png
+    ├── 04_keyscan_test.png
+    ├── 05_medium_integrity_token.png
+    ├── 06_uac_configuration.png
+    ├── 07_windows_build.png
+    └── 08_high_integrity_cmd.png
+```
+
 ## Verified Results
 
 - A Windows Meterpreter Reverse HTTPS payload was generated and manually executed by the author.
