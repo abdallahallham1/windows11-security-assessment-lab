@@ -16,3 +16,5 @@ I am continuing to study Windows UAC behavior, documented Local Privilege Escala
 The goal is to understand Windows security boundaries through hands-on testing, evidence-based analysis, and accurate technical documentation.
 
 #CyberSecurity #Windows11 #Metasploit #RedTeam #UAC #PrivilegeEscalation #SecurityResearch
+
+Project repository: https://github.com/abdallahallham1/windows11-security-assessment-lab
