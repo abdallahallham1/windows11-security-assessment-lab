@@ -66,3 +66,40 @@ evidence/
 - [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 
 > All tests were conducted on a system controlled by the author. Do not run payloads or testing tools against systems without explicit authorization.
+>
+> ---
+
+## Evidence & Screenshots
+
+### 1. Kali Linux and Payload Preparation
+![Kali Interface](evidence/01_kali_interface_payload_list.png)
+
+### 2. Payload Generation
+![Payload Generation](evidence/02_payload_generation.png)
+
+### 3. Meterpreter Session and System Information
+![Meterpreter Session](evidence/03_handler_meterpreter_sysinfo.png)
+
+### 4. Controlled Keyscan Test
+![Keyscan Test](evidence/04_keyscan_test.png)
+
+### 5. Medium Integrity Token Analysis
+![Medium Integrity](evidence/05_medium_integrity_token.png)
+
+### 6. UAC Configuration
+![UAC Configuration](evidence/06_uac_configuration.png)
+
+### 7. Windows Build Verification
+![Windows Build](evidence/07_windows_build.png)
+
+### 8. High Integrity Administrator Context
+![High Integrity](evidence/08_high_integrity_cmd.png)
+
+---
+
+## Research Status
+
+Initial access and UAC analysis completed.
+Local Privilege Escalation research remains ongoing.
+
+**Note:** The High Integrity context was obtained through a separate, user-approved UAC elevation. No successful UAC bypass or exploitation-based privilege escalation is claimed.
